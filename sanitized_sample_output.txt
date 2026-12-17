@@ -1,0 +1,14 @@
+admin@workstation-01:~$ sudo /usr/local/sbin/zorin_reboot.sh dry-run +15
+2026-12-02 11:15:19 SAST - [DRY-RUN] Simulating reboot scheduling with target argument: '+15'
+2026-12-02 11:15:19 SAST - [DRY-RUN] /var/run/reboot-required is NOT present (no pending OS update reboot flag).
+2026-12-02 11:15:19 SAST - [DRY-RUN] No system shutdown/reboot is currently queued.
+2026-12-02 11:15:19 SAST - [DRY-RUN] Skipping 'shutdown' and desktop notification calls. Test completed cleanly.
+
+admin@workstation-01:~$ sudo /usr/local/sbin/zorin_reboot.sh +5
+2026-12-02 11:19:03 SAST - Scheduling reboot with parameter: '+5'
+Reboot scheduled for Wed 2026-12-02 11:24:04 SAST, use 'shutdown -c' to cancel.
+2026-12-02 11:19:04 SAST - Shutdown command accepted for '+5'.
+
+admin@workstation-01:~$ sudo /usr/local/sbin/zorin_reboot.sh cancel
+2026-12-02 11:19:57 SAST - Cancelling any scheduled shutdown/reboot...
+2026-12-02 11:20:01 SAST - Cancel complete.
